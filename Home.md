@@ -1,0 +1,8 @@
+# Welcome to the react-it-idol-app wiki!
+
+This project developed with following technology as,
+### 1) Bootstrap 3
+### 2) Javascript
+### 3) React 16.13.1
+
+**Project is basically examination system where students can login if id not exists then register themselves from Register screen. Instruction screen for detailed information about Rules about exam and pupil's can give exam and result will get mailed to their registered email id.**
